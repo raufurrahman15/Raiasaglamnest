@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tantu — হাতে বোনা শাড়ি, পাঞ্জাবি ও কারুপণ্য</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a href="index.html" class="logo">Tantu<span>.</span></a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">হোম</a>
+      <a href="shop.html">শপ</a>
+      <a href="shop.html?cat=Saree">শাড়ি</a>
+      <a href="about.html">আমাদের কথা</a>
+      <a href="contact.html">যোগাযোগ</a>
+    </nav>
+    <div class="header-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Search">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+      </a>
+      <button class="icon-btn" data-open-cart aria-label="Cart">
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.836l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 1.881-4.945 2.15-7.717a1.125 1.125 0 00-1.12-1.233H5.106M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="burger" aria-label="Menu">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="taant-divider thin"></div>
+</header>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <span class="hero-eyebrow">তাঁত ঘর থেকে আপনার আলমারি পর্যন্ত</span>
+      <h1>প্রতিটি সুতোয় বোনা <em>একটি গল্প</em></h1>
+      <p>বাংলাদেশের তাঁতিদের হাতে বোনা শাড়ি, পাঞ্জাবি ও কারুপণ্য — নকশা যেখানে ঐতিহ্য থেকে, আর মান যেখানে যত্ন থেকে আসে।</p>
+      <div class="hero-cta">
+        <a href="shop.html" class="btn btn-gold">শপিং শুরু করুন</a>
+        <a href="about.html" class="btn btn-outline" style="border-color:rgba(247,243,236,0.5);color:var(--ivory);">আমাদের গল্প</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://picsum.photos/seed/tantu-hero/800/1000" alt="হাতে বোনা জামদানি শাড়ি">
+      <div class="hero-tag"><b>৭০০+ তাঁতি</b>দেশের বিভিন্ন প্রান্তের কারিগরদের সাথে সরাসরি কাজ করি</div>
+    </div>
+  </div>
+  <div style="height:60px;"></div>
+</section>
+<div class="taant-divider"></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">ক্যাটাগরি</span>
+        <h2>কালেকশন ঘুরে দেখুন</h2>
+      </div>
+      <a href="shop.html" class="section-link">সব দেখুন →</a>
+    </div>
+    <div class="cat-rail" id="cat-rail"></div>
+  </div>
+</section>
+
+<section class="trust-strip">
+  <div class="wrap">
+    <div class="trust-item">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+      <div><b>হাতে যাচাইকৃত মান</b><span>প্রতিটি পণ্য পরীক্ষা করে পাঠানো হয়</span></div>
+    </div>
+    <div class="trust-item">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 0h-12"/></svg>
+      <div><b>সারা দেশে ডেলিভারি</b><span>ঢাকায় ২৪ঘন্টা, দেশজুড়ে ৩-৫ দিন</span></div>
+    </div>
+    <div class="trust-item">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"/></svg>
+      <div><b>ক্যাশ অন ডেলিভারি</b><span>এবং সব ধরনের কার্ড/মোবাইল পেমেন্ট</span></div>
+    </div>
+    <div class="trust-item">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/></svg>
+      <div><b>৭ দিনের রিটার্ন</b><span>পছন্দ না হলে সহজ পরিবর্তন</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">নতুন ও জনপ্রিয়</span>
+        <h2>ফিচার্ড পণ্য</h2>
+      </div>
+      <a href="shop.html" class="section-link">সব পণ্য →</a>
+    </div>
+    <div class="product-grid" id="featured-grid"></div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="wrap">
+    <h2>নতুন কালেকশনের খবর পান সবার আগে</h2>
+    <p>সাপ্তাহিক নিউজলেটারে নতুন ডিজাইন আর বিশেষ অফার — স্প্যাম নয়, শুধু দরকারি খবর।</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('সাবস্ক্রাইব করার জন্য ধন্যবাদ!'); this.reset();">
+      <input type="email" placeholder="আপনার ইমেইল" required>
+      <button type="submit" class="btn btn-gold">সাবস্ক্রাইব</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Tantu.</div>
+        <p style="font-size:13.5px;max-width:260px;">বাংলাদেশের তাঁতিদের হাতে তৈরি পোশাক ও কারুপণ্য, সরাসরি আপনার দরজায়।</p>
+      </div>
+      <div>
+        <h4>শপ</h4>
+        <ul>
+          <li><a href="shop.html?cat=Saree">শাড়ি</a></li>
+          <li><a href="shop.html?cat=Panjabi">পাঞ্জাবি</a></li>
+          <li><a href="shop.html?cat=Kurti">কুর্তি</a></li>
+          <li><a href="shop.html?cat=Jewelry">গয়না</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>কোম্পানি</h4>
+        <ul>
+          <li><a href="about.html">আমাদের কথা</a></li>
+          <li><a href="contact.html">যোগাযোগ</a></li>
+          <li><a href="#">তাঁতি অংশীদার</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>সহায়তা</h4>
+        <ul>
+          <li><a href="#">ডেলিভারি তথ্য</a></li>
+          <li><a href="#">রিটার্ন নীতি</a></li>
+          <li><a href="contact.html">সাইজ গাইড</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Tantu. সর্বস্বত্ব সংরক্ষিত।</span>
+      <span>তৈরি হয়েছে বাংলাদেশের তাঁতিদের জন্য, ভালোবাসা দিয়ে।</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-overlay"></div>
+<div class="cart-drawer">
+  <div class="drawer-head"><h3>আপনার ঝুড়ি</h3><button class="drawer-close">&times;</button></div>
+  <div class="drawer-body"></div>
+  <div class="drawer-foot"></div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script>
+  document.getElementById("cat-rail").innerHTML = CATEGORIES.map(c => `
+    <a class="cat-card" href="shop.html?cat=${encodeURIComponent(c.name)}">
+      <img src="${c.img}" alt="${c.name}">
+      <div class="cat-label">
+        <span class="eyebrow">কালেকশন</span>
+        <h3>${c.name}</h3>
+      </div>
+    </a>
+  `).join("");
+
+  const featured = PRODUCTS.filter(p => p.badge).slice(0,4).concat(PRODUCTS.slice(0,4)).slice(0,4);
+  document.getElementById("featured-grid").innerHTML = featured.map(p => `
+    <a class="product-card" href="product.html?id=${p.id}">
+      <div class="product-media">
+        ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ""}
+        <img src="${p.img[0]}" alt="${p.title}">
+        <button class="product-quickadd" onclick="event.preventDefault(); addToCart('${p.id}','${p.colors[0]}',1);">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+        </button>
+      </div>
+      <div class="product-body">
+        <span class="product-cat">${p.cat}</span>
+        <h3 class="product-title">${p.title}</h3>
+        <div class="product-price-row">
+          <span class="product-price">${p.oldPrice ? `<span class="old">${fmtTk(p.oldPrice)}</span>`:""}${fmtTk(p.price)}</span>
+        </div>
+      </div>
+    </a>
+  `).join("");
+</script>
+</body>
+</html>
